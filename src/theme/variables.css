@@ -1,0 +1,14 @@
+:root {
+  --ion-color-primary: #3880ff;
+  --ion-color-primary-rgb: 56,128,255;
+  --ion-color-secondary: #ff6600;
+  --ion-color-secondary-rgb: 255,102,0;
+  --ion-color-tertiary: #10dc60;
+  --ion-color-tertiary-rgb: 16,220,96;
+  --ion-color-success: #2dd36f;
+  --ion-color-warning: #ffc409;
+  --ion-color-danger: #eb445a;
+  --ion-color-dark: #222428;
+  --ion-color-medium: #989aa2;
+  --ion-color-light: #f4f5f8;
+}
